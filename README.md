@@ -41,11 +41,6 @@ I build the unglamorous layer that makes AI coding agents faster and cheaper to 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
----
-
-## GitHub
-
-![Stats](https://github-readme-stats.vercel.app/api?username=sebasaurio&show_icons=true&hide_border=true&hide_title=true&count_private=true&theme=transparent)
 
 ---
 
