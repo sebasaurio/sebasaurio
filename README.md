@@ -1,5 +1,7 @@
 # Sebastian Cardoza
 
+**English** | [Español](README.es.md)
+
 **AI developer tooling · Algorithmic trading**
 
 I build the unglamorous layer that makes AI coding agents faster and cheaper to run — command rewriting, token compression, hooks, statuslines — and open-source tools for systematic trading.
@@ -10,8 +12,8 @@ I build the unglamorous layer that makes AI coding agents faster and cheaper to 
 
 | Project | What it does |
 | --- | --- |
-| **[antigravity-rtk](https://github.com/sebasaurio/antigravity-rtk)** | Transparent command rewriting + PreToolUse hooks that cut LLM context by **60–90%** tokens in Google Antigravity CLI and Codex CLI. |
-| **[antigravity-statusline](https://github.com/sebasaurio/antigravity-statusline)** | Zero-dependency statusline for Antigravity CLI: live quota, context window, Git branch and RTK metrics. |
+| **[antigravity-rtk](https://github.com/sebasaurio/antigravity-rtk)** | Transparent command rewriting, PreToolUse hooks and filters that cut LLM context by **60–90%** tokens in Google Antigravity CLI and Codex CLI. |
+| **[antigravity-statusline](https://github.com/sebasaurio/antigravity-statusline)** | Zero-dependency statusline for Antigravity CLI: live quota, context window, Git branch and RTK metrics, plus a Codex footer preset. |
 
 ## Algorithmic trading
 
@@ -19,7 +21,7 @@ I build the unglamorous layer that makes AI coding agents faster and cheaper to 
 
 | Project | What it does |
 | --- | --- |
-| **[SQXPlugins](https://github.com/sebasaurio/SQXPlugins)** | 18 single-file plugins for the StrategyQuant X *Results* tab — offline validation suite: yearly performance, drawdown anatomy, edge decay, permutation tests, Monte Carlo. |
+| **[SQXPlugins](https://github.com/sebasaurio/SQXPlugins)** | 18 single-file plugins for the StrategyQuant X *Results* tab — offline validation suite: yearly performance, drawdown anatomy, edge decay, permutation tests, Monte Carlo and more. |
 | **[BlockSettings](https://github.com/sebasaurio/BlockSettings)** | Calibrates SQX AlgoWizard block ranges and outputs a patched `.sqb` ready to import. [Demo](https://blocksettings.vercel.app) |
 | **[MetatraderAnalysis](https://github.com/sebasaurio/MetatraderAnalysis)** | Interactive dashboards for MetaTrader 5 trade history: profit factor, drawdown, equity curves, Monte Carlo, MAE/MFE. [Demo](https://metatrader-analysis.vercel.app) |
 | **[VirtualSQX](https://github.com/sebasaurio/VirtualSQX)** | Windows desktop app (Tauri) that organizes SQX strategies virtually — folders, tags, Kanban, duplicate detection. |
@@ -40,7 +42,6 @@ I build the unglamorous layer that makes AI coding agents faster and cheaper to 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
 
 ---
 
