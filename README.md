@@ -44,6 +44,12 @@ I build the unglamorous layer that makes AI coding agents faster and cheaper to 
 
 ---
 
+## GitHub
+
+![Open source highlights: 7 public repositories, 3 live demos, MIT licensed](assets/highlights.svg)
+
+---
+
 ## Contact
 
 [![Website](https://img.shields.io/badge/Website-tools--manager-000?style=flat-square&logo=vercel&logoColor=white)](https://tools-manager-eight.vercel.app)
