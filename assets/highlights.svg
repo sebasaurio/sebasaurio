@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="160" viewBox="0 0 880 160" role="img" aria-label="Open source highlights: 7 public repositories, 3 live demos, MIT licensed on every repo">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="0.55" stop-color="#10b981" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="159" rx="16" fill="#0a0e14" stroke="#1f2937"/>
+  <rect x="28" y="0" width="824" height="2" rx="1" fill="url(#accent)"/>
+  <text x="40" y="45" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2" fill="#34d399">OPEN SOURCE</text>
+  <text x="840" y="45" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#a1a1aa">AI developer tooling · Algorithmic trading</text>
+  <line x1="280" y1="72" x2="280" y2="128" stroke="#27272a" stroke-width="1"/>
+  <line x1="550" y1="72" x2="550" y2="128" stroke="#27272a" stroke-width="1"/>
+  <text x="40" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="700" fill="#fafafa">7</text>
+  <text x="40" y="126" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#a1a1aa">public repositories</text>
+  <text x="310" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="700" fill="#fafafa">3</text>
+  <text x="310" y="126" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#a1a1aa">live demos</text>
+  <text x="580" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="700" fill="#fafafa">MIT</text>
+  <text x="580" y="126" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#a1a1aa">license on every repo</text>
+</svg>
